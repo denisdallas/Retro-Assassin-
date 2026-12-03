@@ -68,9 +68,9 @@ export const MainMenu: React.FC<MainMenuProps> = ({
           <div className="absolute -inset-1 rounded-2xl border border-rose-500/30 animate-pulse pointer-events-none" />
         </div>
 
-        {/* Title: Exact required name "cyber Shadow" */}
+        {/* Title: Product name "Retro Assassin" */}
         <h1 className="text-4xl sm:text-5xl font-black font-mono tracking-wider uppercase text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-sky-200 to-rose-400 drop-shadow-[0_0_20px_rgba(0,240,255,0.4)]">
-          cyber Shadow
+          Retro Assassin
         </h1>
         <p className="mt-2 text-xs font-mono text-cyan-300/80 tracking-widest uppercase">
           Tactical Top-Down Cyberpunk Stealth

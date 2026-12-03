@@ -14,8 +14,8 @@ export default defineConfig(() => {
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png'],
         manifest: {
           id: '/',
-          name: 'cyber Shadow',
-          short_name: 'cyber Shadow',
+          name: 'Retro Assassin',
+          short_name: 'Retro Assassin',
           description: 'Retro top-down stealth action game. Strike from neon shadows, dodge laser traps, eliminate cybernetic guards and bosses, use high-tech gadgets, and dominate endless mode.',
           theme_color: '#090d16',
           background_color: '#030712',
@@ -59,8 +59,7 @@ export default defineConfig(() => {
       },
     },
     server: {
-      // HMR is disabled in AI Studio via DISABLE_HMR env var.
-      // Do not modify—file watching is disabled to prevent flickering during agent edits.
+      // Set DISABLE_HMR=true to disable hot reload in constrained environments.
       hmr: process.env.DISABLE_HMR !== 'true',
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
